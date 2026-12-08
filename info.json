@@ -1,0 +1,17 @@
+{
+	"name": "Gilded In Her Grace",
+	"description": "Gilded In Her Grace shows the Sister Novitiate's Gilded Health as a gold section of the health bar",
+	"version": "1.0.0",
+	"author": "Wobin",
+	"homepage": "https://www.nexusmods.com/warhammer40kdarktide/mods/1725",
+	"source": "https://github.com/Wobin/Gilded-In-Her-Grace",
+	"funding": {
+		"kofi": "https://ko-fi.com/wobin_dwonderdog"
+	},
+	"nexusId": "1725",
+	"order": {
+		"require": [],
+		"this_after": [],
+		"this_before": []
+	}
+}
